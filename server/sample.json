@@ -1,0 +1,20 @@
+{
+  "title": "HOME SENSORS",
+  "updated_at": "14:32 UTC",
+  "metrics": [
+    {"label": "TEMPERATURE", "value": "21.4 C", "detail": "Living room"},
+    {"label": "HUMIDITY", "value": "48 %", "detail": "Comfortable"},
+    {"label": "AIR QUALITY", "value": "Good", "detail": "Sensor online"},
+    {"label": "BATTERY", "value": "86 %", "detail": "Hallway sensor"}
+  ],
+  "table": {
+    "headers": ["ROOM", "TEMP", "STATE"],
+    "rows": [
+      ["Kitchen", "20.8 C", "OK"],
+      ["Bedroom", "19.6 C", "OK"],
+      ["Study", "21.1 C", "OK"]
+    ]
+  },
+  "footer": "DEMO - fictional sample readings",
+  "bottom_blank_px": 0
+}

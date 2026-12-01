@@ -1,0 +1,6 @@
+{
+  "items": [
+    {"name": "Start dashboard", "action": "/mnt/us/dashboard/start-dashboard.sh"},
+    {"name": "Stop dashboard", "action": "/mnt/us/dashboard/stop-dashboard.sh"}
+  ]
+}
